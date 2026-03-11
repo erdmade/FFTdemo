@@ -1,0 +1,86 @@
+# ------------------------------
+
+# Python virtual environments
+
+# ------------------------------
+
+.venv/
+venv/
+env/
+ENV/
+
+# ------------------------------
+
+# Python cache / compiled files
+
+# ------------------------------
+
+**pycache**/
+*.py[cod]
+*$py.class
+
+# ------------------------------
+
+# Jupyter Notebook
+
+# ------------------------------
+
+.ipynb_checkpoints/
+
+# Optional: ignore notebook outputs (if desired)
+
+# Uncomment if you don't want outputs committed
+
+# *.ipynb
+
+# ------------------------------
+
+# Build / packaging
+
+# ------------------------------
+
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ------------------------------
+
+# Python tooling caches
+
+# ------------------------------
+
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ------------------------------
+
+# Environment variables
+
+# ------------------------------
+
+.env
+.env.*
+
+# ------------------------------
+
+# IDE / editors
+
+# ------------------------------
+
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ------------------------------
+
+# OS files
+
+# ------------------------------
+
+.DS_Store
+Thumbs.db
